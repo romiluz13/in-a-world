@@ -1,0 +1,177 @@
+[
+  {
+    "repo": "bigskysoftware/htmx",
+    "genre": "blockbuster",
+    "still": "blockbuster.jpg",
+    "file": "htmx-blockbuster.mp4",
+    "title": "htmx",
+    "head": "51c3e67b",
+    "date": "2026-11-18",
+    "seed": 0,
+    "open": "This trailer has been approved for all branches",
+    "end": "Coming soon to master",
+    "lines": [
+      {
+        "cards": [
+          "In 2020",
+          "there was a first commit"
+        ],
+        "command": "git log --format=%ad"
+      },
+      {
+        "cards": [
+          "472 authors",
+          "One repo",
+          "There will be conflicts"
+        ],
+        "command": "git shortlog -sn --no-merges HEAD"
+      },
+      {
+        "cards": [
+          "Then, silence",
+          "56 days of it",
+          "And then a commit"
+        ],
+        "command": "git log --format=%ad"
+      },
+      {
+        "cards": [
+          "htmx.js",
+          "5,393 lines",
+          "Bring water"
+        ],
+        "command": "git show HEAD:src/htmx.js | wc -l"
+      },
+      {
+        "cards": [
+          "917,806 lines",
+          "deleted",
+          "in one commit"
+        ],
+        "command": "git log --no-merges -M --numstat"
+      },
+      {
+        "cards": [
+          "29 TODOs remain at large"
+        ],
+        "command": "git grep -ow TODO HEAD"
+      }
+    ]
+  },
+  {
+    "repo": "antirez/kilo",
+    "genre": "horror",
+    "still": "horror.jpg",
+    "file": "kilo-horror.mp4",
+    "title": "kilo",
+    "head": "323d93b",
+    "date": "2025-01-04",
+    "seed": 2,
+    "open": "Do not watch this in production",
+    "end": "Already on master",
+    "lines": [
+      {
+        "cards": [
+          "Something was committed",
+          "in 2016"
+        ],
+        "command": "git log --format=%ad"
+      },
+      {
+        "cards": [
+          "7 authors",
+          "went in"
+        ],
+        "command": "git shortlog -sn --no-merges HEAD"
+      },
+      {
+        "cards": [
+          "kilo.c",
+          "They changed it 12 times",
+          "It keeps coming back"
+        ],
+        "command": "git log --no-merges --follow --diff-filter=M --format=%h -- kilo.c"
+      },
+      {
+        "cards": [
+          "1,644 days of silence",
+          "Then, a commit"
+        ],
+        "command": "git log --format=%ad"
+      },
+      {
+        "cards": [
+          "Do not scroll",
+          "to the bottom",
+          "of kilo.c"
+        ],
+        "command": "git show HEAD:kilo.c | wc -l"
+      },
+      {
+        "cards": [
+          "Still no tests"
+        ],
+        "command": "git ls-files"
+      }
+    ]
+  },
+  {
+    "repo": "left-pad/left-pad",
+    "genre": "nature",
+    "still": "nature.jpg",
+    "file": "left-pad-nature.mp4",
+    "title": "left-pad",
+    "head": "2fca615",
+    "date": "2019-03-15",
+    "seed": 11,
+    "open": "Please keep your voice down",
+    "end": "Only on master",
+    "lines": [
+      {
+        "cards": [
+          "This colony",
+          "has lived here since 2014"
+        ],
+        "command": "git log --format=%ad"
+      },
+      {
+        "cards": [
+          "Its smallest message",
+          "5 characters",
+          "We leaned in to hear it"
+        ],
+        "command": "git log --no-merges --format=%B"
+      },
+      {
+        "cards": [
+          "Its call is unmistakable",
+          "Fix. Fix. Fix.",
+          "3 times"
+        ],
+        "command": "git log --no-merges --format=%s"
+      },
+      {
+        "cards": [
+          "It once shed 55 lines",
+          "It will not discuss it"
+        ],
+        "command": "git log --no-merges -M --numstat"
+      },
+      {
+        "cards": [
+          "For 277 days",
+          "it did not move",
+          "We feared the worst"
+        ],
+        "command": "git log --format=%ad"
+      },
+      {
+        "cards": [
+          "No tests were disturbed",
+          "during filming"
+        ],
+        "command": "git ls-files"
+      }
+    ]
+  }
+]
